@@ -1,0 +1,118 @@
+{
+  "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+  "status": "auditoria técnica concluída; aprovação editorial e direitos de uso pendentes",
+  "source_markdown": "1.2-Categorias-de-habilitacao.md",
+  "assets_directory": "assets/",
+  "images": [
+    {
+      "capture_index": 33,
+      "file": "assets/01-navegacao-interior-aguas-abrigadas.jpg",
+      "original_filename": "2klrCZ3aSwpYet8vUvOhTNL1RxxjcNKvedQSeuRKcVY9DWuAecciMlodSM3h2WkzJ9HHqyTT9hIpPmLImwk9KPcfkZFQrPd4r7bX67LymHEBVIwp3YwzSgAaQzuBBGvMbQuVWAE5KqemzYzKCmsnddlzY0V1xhlYOUST2ByOmto.jpg",
+      "format": "JPEG",
+      "width": 980,
+      "height": 551,
+      "bytes": 78102,
+      "alt_original": "Boat Training | RYA Training | BH Marine | Dorset",
+      "editorial_description": "Imagem de lancha em águas interiores tranquilas; candidata à primeira imagem do AsyncImageGroup.",
+      "source_url": "https://images.openai.com/static-rsc-4/2klrCZ3aSwpYet8vUvOhTNL1RxxjcNKvedQSeuRKcVY9DWuAecciMlodSM3h2WkzJ9HHqyTT9hIpPmLImwk9KPcfkZFQrPd4r7bX67LymHEBVIwp3YwzSgAaQzuBBGvMbQuVWAE5KqemzYzKCmsnddlzY0V1xhlYOUST2ByOmto?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 34,
+      "file": "assets/02-navegacao-costeira-ondas-e-arrebentacao.jpg",
+      "original_filename": "t2lYm7uZg_1sn6SCyXAZBFxPLGExH2JqWXCMew1NnXMVasuYRM_tp92AJCcmJm2ApxtR4NA9Syxg1ZBDKYGGkgQUuAVqJHP7BqIzVDv-wFNgBXY4rDD1pmUKrnRsNHWBFiHuEbOAD54qVj3.jpg",
+      "format": "JPEG",
+      "width": 1290,
+      "height": 860,
+      "bytes": 177763,
+      "alt_original": "The crowded chaos that is the mouth of the Merrimack - The Boston Globe",
+      "editorial_description": "Embarcação motorizada em mar agitado/próximo à arrebentação; candidata à segunda imagem do AsyncImageGroup. Local de origem estrangeiro.",
+      "source_url": "https://images.openai.com/static-rsc-4/t2lYm7uZg_1sn6SCyXAZBFxPLGExH2JqWXCMew1NnXMVasuYRM_tp92AJCcmJm2ApxtR4NA9Syxg1ZBDKYGGkgQUuAVqJHP7BqIzVDv-wFNgBXY4rDD1pmUKrnRsNHWBFiHuEbOAD54qVj3QAYXM58Sf1_z5Agfbe2eumiNZovI?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 35,
+      "file": "assets/03-navegacao-em-mar-agitado.jpg",
+      "original_filename": "km_3jvk-Iy77vv39llSGDjX9MOBiKoeD54GLt492I_vVINYB18cnjcKnnB-HmPwu0icCmUnPF6f_rJsFbG6QzBWB9TMOcjCFkArGRtx1FezOfAiKp3jDofRJm7GqJwdHOUTuKxtvQY2.jpg",
+      "format": "JPEG",
+      "width": 1280,
+      "height": 720,
+      "bytes": 121599,
+      "alt_original": "Upptäcktsesan Väderöarna – en blåsig rapport från fältet - Skippo",
+      "editorial_description": "Embarcação motorizada enfrentando mar agitado; visual de condições adversas. Confirmar pertinência didática antes de publicar.",
+      "source_url": "https://images.openai.com/static-rsc-4/km_3jvk-Iy77vv39llSGDjX9MOBiKoeD54GLt492I_vVINYB18cnjcKnnB-HmPwu0icCmUnPF6f_rJsFbG6QzBWB9TMOcjCFkArGRtx1FezOfAiKp3jDofRJm7GqJwdHOUTuKxtvQY2u0f46GEeH4Tbpxmva7p-RG7ml-wt7rQI?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 36,
+      "file": "assets/04-embarcacao-recreio-navegacao-costeira.jpg",
+      "original_filename": "If89MmdlKy49-H847okczrLuvnyrVp2UCBqi31iSRC5_JanB0B5XHBpN6pyQuXaMeu2YGUkHTfFjmO4FMbxG6DzrkuiWAYCQRunRJC4E_d6IJGq4gQXLSF8BKZ-6mu9TymeLq-vf0HonWpB.jpg",
+      "format": "JPEG",
+      "width": 1500,
+      "height": 844,
+      "bytes": 341330,
+      "alt_original": "Setor de iates de luxo acompanha crescimento do Turismo de luxo no Brasil",
+      "editorial_description": "Embarcação de recreio em baía costeira; candidata à ilustração de navegação costeira.",
+      "source_url": "https://images.openai.com/static-rsc-4/If89MmdlKy49-H847okczrLuvnyrVp2UCBqi31iSRC5_JanB0B5XHBpN6pyQuXaMeu2YGUkHTfFjmO4FMbxG6DzrkuiWAYCQRunRJC4E_d6IJGq4gQXLSF8BKZ-6mu9TymeLq-vf0HonWpB2m49ZVM7ECgrQbxPGUkgjkTOfL5g?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 37,
+      "file": "assets/05-veleiro-em-mar-aberto.jpg",
+      "original_filename": "4Et4TjBYKP4H5tuBEGMRSFVDJZ_Hy3STH_0s6i7lpFF-HZF9xaY1ZhrW_f0KvNBy9XDy2VyjptQCUF5mDxz1GN_va0uh94M8_73oq5J-dIW2YR8TtOmv7j81jOskotnpZxI5DcPFPGqmw6z.jpg",
+      "format": "JPEG",
+      "width": 1280,
+      "height": 853,
+      "bytes": 127552,
+      "alt_original": "ASA Asia",
+      "editorial_description": "Veleiro em mar aberto; candidata à ilustração de navegação oceânica.",
+      "source_url": "https://images.openai.com/static-rsc-4/4Et4TjBYKP4H5tuBEGMRSFVDJZ_Hy3STH_0s6i7lpFF-HZF9xaY1ZhrW_f0KvNBy9XDy2VyjptQCUF5mDxz1GN_va0uh94M8_73oq5J-dIW2YR8TtOmv7j81jOskotnpZxI5DcPFPGqmw6zWlXc9OaQKBB5wmEfKhK2snNYp3Vs?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 38,
+      "file": "assets/06-situacao-1-passeio-em-represa.jpg",
+      "original_filename": "g7ZbV91FSdOgAq6VAz6LQsysixOqiK7gJ8JSpc1MBdU-gjblllwtUiGUu7JxXfPbVFJ-Z_CdkwrwFyEvm1P5S6NRTmBVB8DcS2uBr8KeqVx9evukbmCkhz4x3szCQa8TSG5p8x45W4OdtkI.jpg",
+      "format": "JPEG",
+      "width": 1200,
+      "height": 800,
+      "bytes": 129367,
+      "alt_original": "mindtrip",
+      "editorial_description": "Lancha em lago/represa; correspondência visual forte com Situação 1.",
+      "source_url": "https://images.openai.com/static-rsc-4/g7ZbV91FSdOgAq6VAz6LQsysixOqiK7gJ8JSpc1MBdU-gjblllwtUiGUu7JxXfPbVFJ-Z_CdkwrwFyEvm1P5S6NRTmBVB8DcS2uBr8KeqVx9evukbmCkhz4x3szCQa8TSG5p8x45W4OdtkIQxGOahgiSzbtuC77KPX5ALRhpCK8?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 39,
+      "file": "assets/07-situacao-2-viagem-entre-portos.jpg",
+      "original_filename": "nBTiPxKI4ltzUB--3AXpBGEcRafK9PkfayRgHSZ7iWaGl3k8CGV0alVceIH3JenZyY-8yHVMzY4ZoeSZ4vt0OrJjH9TqECSlCMao_J_LIYKm1mnZTP6Bm9jrHsU996_iNI1qVrIqJf7aV3s.jpg",
+      "format": "JPEG",
+      "width": 1289,
+      "height": 860,
+      "bytes": 162525,
+      "alt_original": "",
+      "editorial_description": "Lancha em águas costeiras próximas à terra; correspondência visual provável com Situação 2.",
+      "source_url": "https://images.openai.com/static-rsc-4/nBTiPxKI4ltzUB--3AXpBGEcRafK9PkfayRgHSZ7iWaGl3k8CGV0alVceIH3JenZyY-8yHVMzY4ZoeSZ4vt0OrJjH9TqECSlCMao_J_LIYKm1mnZTP6Bm9jrHsU996_iNI1qVrIqJf7aV3sS5Bgwk9ODBzynKIZdnUv6UFNCZqU?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    },
+    {
+      "capture_index": 40,
+      "file": "assets/08-situacao-3-travessia-mar-aberto.jpg",
+      "original_filename": "H3fVCYwBInu64ViYzpQm0ZuwiN854Hm0EqapRvlvPAH8s0lddmq1LNiFklXHnmJ_6MpmmDG4Tmy6GNbD5xP7LRhlv2CJJBXnNdtyk03s76xxPHGZgrVuPEmmwOJyFIcRI9vuavPOKWiWAU1.jpg",
+      "format": "JPEG",
+      "width": 1529,
+      "height": 860,
+      "bytes": 231517,
+      "alt_original": "Oyster 745 | 75 Foot Yacht | Offshore Sailboat | Oyster Yachts",
+      "editorial_description": "Veleiro em mar aberto; correspondência visual forte com Situação 3.",
+      "source_url": "https://images.openai.com/static-rsc-4/H3fVCYwBInu64ViYzpQm0ZuwiN854Hm0EqapRvlvPAH8s0lddmq1LNiFklXHnmJ_6MpmmDG4Tmy6GNbD5xP7LRhlv2CJJBXnNdtyk03s76xxPHGZgrVuPEmmwOJyFIcRI9vuavPOKWiWAU17TIUs2UXBmuih-Lv4eJ6SixZ-45U?purpose=inline",
+      "association": "imagem do container da resposta da seção 1.2; associação a componente DIL é inferencial e precisa de validação editorial"
+    }
+  ],
+  "notes": [
+    "Os oito arquivos locais foram identificados por prefixo do token da URL capturada. O nome salvo pelo navegador pode não conter o token completo.",
+    "Índices 38, 39 e 40 têm correspondência visual forte/provável com as Situações 1, 2 e 3, respectivamente.",
+    "Índices 33–37 são imagens candidatas para as ilustrações gerais; a associação exata a cada componente DIL ainda precisa de revisão.",
+    "Direitos autorais/licenças não foram verificados. A captura de imagem exibida na interface não concede direito de publicação."
+  ]
+}

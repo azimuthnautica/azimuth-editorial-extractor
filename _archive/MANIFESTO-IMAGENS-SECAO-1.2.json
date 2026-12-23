@@ -1,0 +1,96 @@
+{
+  "project": "Azimuth Náutica — Guia do Arrais-Amador",
+  "source_file": "captura-contexto-imagens-1.2.json",
+  "captured_image_count_total": 41,
+  "images_in_section_1_2": 8,
+  "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+  "method": "Ancestral DOM: textos dos containers da mensagem identificam o bloco editorial da seção 1.2.",
+  "limitations": [
+    "As URLs foram capturadas da interface original do ChatGPT.",
+    "O manifesto confirma a presença das imagens no container da seção 1.2, mas não identifica com certeza qual componente DIL individual originou cada URL.",
+    "Os índices 33–37 parecem resultados de busca/imagens associados ao conteúdo; os índices 38–40 aparecem próximos dos exemplos de situações 1, 2 e 3.",
+    "Nenhum arquivo de imagem foi baixado nesta etapa; as URLs foram preservadas para captura posterior."
+  ],
+  "images": [
+    {
+      "capture_index": 33,
+      "alt": "Boat Training | RYA Training | BH Marine | Dorset",
+      "width": 980,
+      "height": 551,
+      "url": "https://images.openai.com/static-rsc-4/2klrCZ3aSwpYet8vUvOhTNL1RxxjcNKvedQSeuRKcVY9DWuAecciMlodSM3h2WkzJ9HHqyTT9hIpPmLImwk9KPcfkZFQrPd4r7bX67LymHEBVIwp3YwzSgAaQzuBBGvMbQuVWAE5KqemzYzKCmsnddlzY0V1xhlYOUST2ByOmto?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 34,
+      "alt": "The crowded chaos that is the mouth of the Merrimack - The Boston Globe",
+      "width": 1290,
+      "height": 860,
+      "url": "https://images.openai.com/static-rsc-4/t2lYm7uZg_1sn6SCyXAZBFxPLGExH2JqWXCMew1NnXMVasuYRM_tp92AJCcmJm2ApxtR4NA9Syxg1ZBDKYGGkgQUuAVqJHP7BqIzVDv-wFNgBXY4rDD1pmUKrnRsNHWBFiHuEbOAD54qVj3QAYXM58Sf1_z5Agfbe2eumiNZovI?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 35,
+      "alt": "Upptäcktsesan Väderöarna – en blåsig rapport från fältet - Skippo",
+      "width": 1280,
+      "height": 720,
+      "url": "https://images.openai.com/static-rsc-4/km_3jvk-Iy77vv39llSGDjX9MOBiKoeD54GLt492I_vVINYB18cnjcKnnB-HmPwu0icCmUnPF6f_rJsFbG6QzBWB9TMOcjCFkArGRtx1FezOfAiKp3jDofRJm7GqJwdHOUTuKxtvQY2u0f46GEeH4Tbpxmva7p-RG7ml-wt7rQI?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 36,
+      "alt": "Setor de iates de luxo acompanha crescimento do Turismo de luxo no Brasil",
+      "width": 1500,
+      "height": 844,
+      "url": "https://images.openai.com/static-rsc-4/If89MmdlKy49-H847okczrLuvnyrVp2UCBqi31iSRC5_JanB0B5XHBpN6pyQuXaMeu2YGUkHTfFjmO4FMbxG6DzrkuiWAYCQRunRJC4E_d6IJGq4gQXLSF8BKZ-6mu9TymeLq-vf0HonWpB2m49ZVM7ECgrQbxPGUkgjkTOfL5g?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 37,
+      "alt": "ASA Asia",
+      "width": 1280,
+      "height": 853,
+      "url": "https://images.openai.com/static-rsc-4/4Et4TjBYKP4H5tuBEGMRSFVDJZ_Hy3STH_0s6i7lpFF-HZF9xaY1ZhrW_f0KvNBy9XDy2VyjptQCUF5mDxz1GN_va0uh94M8_73oq5J-dIW2YR8TtOmv7j81jOskotnpZxI5DcPFPGqmw6zWlXc9OaQKBB5wmEfKhK2snNYp3Vs?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 38,
+      "alt": "mindtrip",
+      "width": 1200,
+      "height": 800,
+      "url": "https://images.openai.com/static-rsc-4/g7ZbV91FSdOgAq6VAz6LQsysixOqiK7gJ8JSpc1MBdU-gjblllwtUiGUu7JxXfPbVFJ-Z_CdkwrwFyEvm1P5S6NRTmBVB8DcS2uBr8KeqVx9evukbmCkhz4x3szCQa8TSG5p8x45W4OdtkIQxGOahgiSzbtuC77KPX5ALRhpCK8?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 39,
+      "alt": "",
+      "width": 1289,
+      "height": 860,
+      "url": "https://images.openai.com/static-rsc-4/nBTiPxKI4ltzUB--3AXpBGEcRafK9PkfayRgHSZ7iWaGl3k8CGV0alVceIH3JenZyY-8yHVMzY4ZoeSZ4vt0OrJjH9TqECSlCMao_J_LIYKm1mnZTP6Bm9jrHsU996_iNI1qVrIqJf7aV3sS5Bgwk9ODBzynKIZdnUv6UFNCZqU?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    },
+    {
+      "capture_index": 40,
+      "alt": "Oyster 745 | 75 Foot Yacht | Offshore Sailboat | Oyster Yachts",
+      "width": 1529,
+      "height": 860,
+      "url": "https://images.openai.com/static-rsc-4/H3fVCYwBInu64ViYzpQm0ZuwiN854Hm0EqapRvlvPAH8s0lddmq1LNiFklXHnmJ_6MpmmDG4Tmy6GNbD5xP7LRhlv2CJJBXnNdtyk03s76xxPHGZgrVuPEmmwOJyFIcRI9vuavPOKWiWAU17TIUs2UXBmuih-Lv4eJ6SixZ-45U?purpose=inline",
+      "section": "Módulo 01 / 1.2 — Categorias de habilitação e áreas de navegação",
+      "context_excerpt": "MÓDULO 01 — INTRODUÇÃO À NAVEGAÇÃO AMADORA 1.2 Categorias de habilitação e áreas de navegação Introdução A navegação de esporte e recreio possui diferentes níveis de habilitação, estabelecidos de acordo com o tipo de embarcação conduzida e a área em que a navegação será realizada. No Brasil, a Autoridade Marítima estabelece cinco categorias de amadores: Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Cada categoria possui atribuições e limites específicos. Conhecer essas diferenças é fundamental para compreender onde o condutor está autorizado a navegar e quais atividades pode exercer. Um erro comum entre iniciantes é acreditar que a categoria de habilitação está relacionada ao tamanho, à potência ou ao porte da embarcação. Na realidade, o limite de atuação do condutor está associado principalmente à área de navegação e ao tipo de embarcação que está autorizado a condu",
+      "association": "Imagem encontrada dentro do container da resposta correspondente à seção 1.2; associação individual a um componente DIL ainda não validada."
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "section": "1.3 Tipos e classificação das embarcações",
+  "source_markdown": "1.3-Tipos-e-classificacao-das-embarcacoes-fonte-DIL.md",
+  "editorial_markdown": "1.3-Tipos-e-classificacao-das-embarcacoes-editorial.md",
+  "source_image_files": 32,
+  "unique_images": 30,
+  "duplicate_groups": [
+    [
+      7,
+      8
+    ],
+    [
+      11,
+      12
+    ]
+  ],
+  "components": [
+    {
+      "component": 1,
+      "type": "AsyncImageGroup",
+      "query": [
+        "small aluminum fishing boat inland lake Brazil",
+        "small inflatable recreational dinghy outboard motor",
+        "traditional canoe calm river"
+      ],
+      "assets": [
+        25,
+        30,
+        1
+      ],
+      "confidence": "alta",
+      "note": "As três imagens correspondem aos exemplos pedidos; a ordem foi ajustada à consulta."
+    },
+    {
+      "component": 2,
+      "type": "AsyncImageGroup",
+      "query": [
+        "recreational motorboat open bow boat",
+        "small cabin cruiser motorboat",
+        "recreational fishing boat offshore"
+      ],
+      "assets": [
+        28,
+        21,
+        5
+      ],
+      "confidence": "alta",
+      "note": "Três exemplos visuais distintos de embarcações motorizadas de médio porte."
+    },
+    {
+      "component": 3,
+      "type": "AsyncImage",
+      "query": "large luxury recreational motor yacht at sea side view",
+      "assets": [
+        27
+      ],
+      "confidence": "alta",
+      "note": "Iate motorizado de grande porte."
+    },
+    {
+      "component": 4,
+      "type": "AsyncImageGroup",
+      "query": [
+        "outboard motor mounted on small recreational boat transom",
+        "inboard marine engine motorboat technical view",
+        "sterndrive inboard outboard marine engine cutaway"
+      ],
+      "assets": [
+        18,
+        14,
+        20
+      ],
+      "confidence": "parcial",
+      "note": "Motor de popa e conjunto centro-rabeta estão ilustrados. Não há imagem inequívoca de motor de centro isolado; não rotular a imagem 14 como motor de centro sem validação técnica."
+    },
+    {
+      "component": 5,
+      "type": "AsyncImageGroup",
+      "query": [
+        "monohull recreational sailing yacht under sail",
+        "sailing catamaran twin hull",
+        "small sport sailing dinghy"
+      ],
+      "assets": [
+        9,
+        16,
+        10
+      ],
+      "confidence": "alta",
+      "note": "Monocasco, catamarã e veleiro esportivo."
+    },
+    {
+      "component": 6,
+      "type": "AsyncImageGroup",
+      "query": [
+        "recreational kayak on calm water",
+        "rowing boat recreational lake",
+        "stand up paddle board water"
+      ],
+      "assets": [
+        3,
+        7,
+        31
+      ],
+      "confidence": "alta",
+      "note": "Caiaque, barco a remo e stand-up paddle."
+    },
+    {
+      "component": 7,
+      "type": "AsyncImage",
+      "query": "personal watercraft jet propulsion water jet propulsion technical cutaway diagram",
+      "assets": [
+        23,
+        26
+      ],
+      "confidence": "parcial",
+      "note": "Diagrama de propulsão por jato e foto de moto aquática. O diagrama parece representar sistema de propulsão de embarcação, não necessariamente um corte específico de moto aquática."
+    },
+    {
+      "component": 8,
+      "type": "AsyncImage",
+      "query": "displacement hull motor yacht underwater side profile technical illustration",
+      "assets": [
+        19
+      ],
+      "confidence": "parcial",
+      "note": "O diagrama é compatível com casco em deslocamento, mas requer validação técnica da geometria antes de publicação."
+    },
+    {
+      "component": 9,
+      "type": "AsyncImage",
+      "query": "planing hull speedboat side profile hydrodynamic plane technical illustration",
+      "assets": [
+        28,
+        13
+      ],
+      "confidence": "parcial",
+      "note": "Não há perfil técnico inequívoco de casco planante. A lancha em velocidade é apenas ilustração fotográfica; o diagrama 13 é vista superior e não deve ser apresentado como perfil hidrodinâmico."
+    },
+    {
+      "component": 10,
+      "type": "AsyncImage",
+      "query": "semi displacement hull motor yacht underwater profile technical illustration",
+      "assets": [
+        22
+      ],
+      "confidence": "alta",
+      "note": "O próprio diagrama identifica casco semiplanante."
+    },
+    {
+      "component": 11,
+      "type": "AsyncImageGroup",
+      "query": [
+        "catamaran hull underwater twin hull profile",
+        "recreational catamaran sailing boat side view"
+      ],
+      "assets": [
+        2,
+        29
+      ],
+      "confidence": "parcial",
+      "note": "Catamarã à vela confirmado; a imagem submersa 2 mostra dois cascos, mas a identificação do modelo precisa ser validada."
+    },
+    {
+      "component": 12,
+      "type": "AsyncImage",
+      "query": "open bow recreational speedboat boat",
+      "assets": [
+        28
+      ],
+      "confidence": "alta",
+      "note": "Card lancha aberta."
+    },
+    {
+      "component": 13,
+      "type": "AsyncImage",
+      "query": "cabin cruiser recreational motorboat",
+      "assets": [
+        21
+      ],
+      "confidence": "alta",
+      "note": "Card lancha cabinada."
+    },
+    {
+      "component": 14,
+      "type": "AsyncImage",
+      "query": "Brazilian aluminum fishing boat motor outboard",
+      "assets": [
+        25
+      ],
+      "confidence": "alta",
+      "note": "Card barco de alumínio."
+    },
+    {
+      "component": 15,
+      "type": "AsyncImage",
+      "query": "recreational rigid inflatable boat RIB motorboat",
+      "assets": [
+        6
+      ],
+      "confidence": "alta",
+      "note": "Card bote inflável/semirrígido."
+    },
+    {
+      "component": 16,
+      "type": "AsyncImage",
+      "query": "recreational sailing yacht monohull",
+      "assets": [
+        17
+      ],
+      "confidence": "alta",
+      "note": "Card veleiro."
+    },
+    {
+      "component": 17,
+      "type": "AsyncImage",
+      "query": "recreational sailing catamaran twin hull yacht",
+      "assets": [
+        29
+      ],
+      "confidence": "alta",
+      "note": "Card catamarã."
+    },
+    {
+      "component": 18,
+      "type": "AsyncImage",
+      "query": "personal watercraft jet ski side view",
+      "assets": [
+        26
+      ],
+      "confidence": "alta",
+      "note": "Card moto aquática."
+    }
+  ],
+  "assets": [
+    {
+      "capture_index": 1,
+      "source_filename": "-86vpLCbyWRApNeUjluf_T9gJ8XUYTu-yjF8ylT3jJxS7ptCqMGkFSEyxt8PBHBDCuuFXvI2eEncbOL0SRJhHxqiS368o4nsO-ngyklgVIFGirD6eOr5oumSMVaCtRSNERe.jpg",
+      "editorial_filename": "canoa-em-rio-calmo.jpg",
+      "description": "Canoa em ambiente fluvial",
+      "width": 1200,
+      "height": 797,
+      "bytes": 147970,
+      "sha256": "67adc3e36fb33114c1f484a2f02a330358fa628683dfd56a0bc71f0afd50e11e",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 1 — embarcações miúdas"
+    },
+    {
+      "capture_index": 2,
+      "source_filename": "4hrjFCpXYK1AhrsUJyWqMTJn98IJ8Olj_W094ELrgrJ9UTJOr1hnb5NJYTGDtGqAwNKiPWtqyWR7Dttg6_U0aXyZw7S2LFWl-OawSmyNsqU-iLh9Zsw8eQxy483mP32VXwf.jpg",
+      "editorial_filename": "casco-duplo-visto-submerso.jpg",
+      "description": "Vista submersa de dois cascos",
+      "width": 1147,
+      "height": 860,
+      "bytes": 38116,
+      "sha256": "cd7424f818b26aae7812970eb940c7bfab287d0cc96834c39803ea3c83c52922",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 11 — multicascos; confirmar se a imagem representa o modelo pretendido"
+    },
+    {
+      "capture_index": 3,
+      "source_filename": "BJQbgyhvrZRR0vr-1xsh7EjvvZB-SWwLnrfTvauq3UBL37fJgyJJb9OhGZy2bi-lm1gR2Nk_k5DfZV9OwXeJUCbe96_YK_t9IPg16M-JKkUVxEbmcQ4pkZcx_-57fcJLas9.jpg",
+      "editorial_filename": "caiaque-recreativo.jpg",
+      "description": "Caiaque recreativo",
+      "width": 1024,
+      "height": 683,
+      "bytes": 132841,
+      "sha256": "29dfd059fe692688d67863f4fead13e5a8b6e1fdb7f1b93c9bd48d9891b17eb9",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 6 — propulsão humana"
+    },
+    {
+      "capture_index": 4,
+      "source_filename": "BaldVMTFBdn83SAroVecx37roA7_r-Jh-umFZc1bs5JNmOdKIzAXjJxPWPZmCFSEbPz3kX9tHJrFAoOWMFH7JbIWgrg4_4sAfx45t2jItA2rt_px3vBV3ghSaNFfIFcEdb1.jpg",
+      "editorial_filename": "catamara-vista-frontal.jpg",
+      "description": "Catamarã visto de frente",
+      "width": 800,
+      "height": 533,
+      "bytes": 42195,
+      "sha256": "b66e65aabe3d12053cc36cc3425b2b271eabc35e943d2e1a215b35f11152cef6",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": false,
+      "editorial_notes": "Referência complementar de multicasco"
+    },
+    {
+      "capture_index": 5,
+      "source_filename": "EYJA54IkaJOc-ozioWeJ4uawi23xoSp9ksrJV3PWnsRY4hNqIXu1A43qywY7-gbLPOO_jN8K3hOEqxlcWPOHcSKaJ8XMNizNGtTIj2wXzJPtTxA_1oJzCsRj64YSYweV98f.jpg",
+      "editorial_filename": "lancha-pesca-esportiva-mar-aberto.jpg",
+      "description": "Lancha de pesca esportiva em mar aberto",
+      "width": 800,
+      "height": 400,
+      "bytes": 47380,
+      "sha256": "1f3a42a50c6d390901fe7063ba5bcacea869776886675a5ecdf2be61612dc742",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 2 — embarcações de médio porte"
+    },
+    {
+      "capture_index": 6,
+      "source_filename": "HqHxNqOy5Bigc5Zha3iLLGCGpywBhS64846CwFCIR2Hge5lef9K2AktvmqnxlfUDuwWaUMQogCWA4MRdv-4EdnwjqUCretJL28mev6Lc1JDTVH7lADts5WTq-qMtHMXDecD.jpg",
+      "editorial_filename": "bote-semirrigido.jpg",
+      "description": "Bote semirrígido com motor",
+      "width": 1200,
+      "height": 628,
+      "bytes": 124429,
+      "sha256": "a38b83be4b997fa30922aca2a988731d24dde2da2a0b5db0818709e308158fe8",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 2 e card de bote semirrígido"
+    },
+    {
+      "capture_index": 7,
+      "source_filename": "I6Y9gcELf_P2q9K44Va8f5LHWYAxf5tInRad9jWtBryOIw0M5H4o26fX6PKMIi3b2oog6s25YJ7TXLh9tjcqajN_z-BRpRLKtNs14dbfe27ye6B9O4fuwTVAzkJg7qg.jpg",
+      "editorial_filename": "barco-a-remo.jpg",
+      "description": "Barco a remo",
+      "width": 800,
+      "height": 600,
+      "bytes": 96023,
+      "sha256": "247a96d5f1a2a06754e8fc4481fa20333e6866af22882ca5c3b0edae93820e35",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 6 — propulsão humana"
+    },
+    {
+      "capture_index": 8,
+      "source_filename": "I6Y9gcELf_P2q9K44Va8f5LHWYAxf5tInRad9jWtBryOIw0M5H4o26fX6PKMIi3b2oog6s25YJ7TXLh9tjcqajN_z-BRpRLKtNs14dbfe27ye6B9O4fuwTVAzkJg7qg6-Nr.jpg",
+      "editorial_filename": "barco-a-remo.jpg",
+      "description": "Imagem de referência 8",
+      "width": 800,
+      "height": 600,
+      "bytes": 96023,
+      "sha256": "247a96d5f1a2a06754e8fc4481fa20333e6866af22882ca5c3b0edae93820e35",
+      "duplicate_of_capture_index": 7,
+      "selected_for_editorial": false,
+      "editorial_notes": "Não selecionada para inserção no texto"
+    },
+    {
+      "capture_index": 9,
+      "source_filename": "IJkBgWMacBuvmFbVNmw9wjzyzICOZNE78XDLfieXu0xM8FiGIP0nnLmJQmbUjRQAspk6MyXbeb341rcHcHvhNOavfLzXnqkYh2E8TkOVE5DrPROPMO2kxIUOEh3krC2MVwM.jpg",
+      "editorial_filename": "veleiro-monocasco-cruzeiro.jpg",
+      "description": "Veleiro monocasco",
+      "width": 1024,
+      "height": 684,
+      "bytes": 135968,
+      "sha256": "a1f599aac945d0fc83aeb8ddcc30bb1c6d03806651e5cce999a9e93c471abf7c",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 5 — embarcações à vela"
+    },
+    {
+      "capture_index": 10,
+      "source_filename": "N5_AMlXvyNF0adE0QdXS9QcvOW7hnkuTcXhhmoniPUkEaPQmCvENtRE5l2c2YqP09duacthLdjuuPdvOYVv4GtO3yrpLr3ax_-ytA6SQVAYbIauusQc3Xq7YsN3HwNGtDkY.jpg",
+      "editorial_filename": "veleiro-esportivo-dingue.jpg",
+      "description": "Veleiro esportivo tipo dingue",
+      "width": 800,
+      "height": 533,
+      "bytes": 64422,
+      "sha256": "b5d4f57e6c8f3979bba2eee669a32b956792e20ad18a848d5de105ea65f94c08",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 5 — embarcações à vela"
+    },
+    {
+      "capture_index": 11,
+      "source_filename": "NLYJyib515G9q_eiE-L87pK6lG6A2fUUwO55qGnoisldwyfhncmyM4v_0L4fvr6XVu29DV_nbvb-2QN0N50F6NTKiDhSRs-wRFsBIseIdlmUKTm3-uHUP9fP9hCdN7_ (1).jpg",
+      "editorial_filename": "lancha-aberta-em-velocidade.jpg",
+      "description": "Lancha aberta em navegação rápida",
+      "width": 488,
+      "height": 353,
+      "bytes": 33813,
+      "sha256": "37cedebb71f0f06b64b4529124d90e9f516b4b9ef77544dd1dc2cb765a787f6a",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": false,
+      "editorial_notes": "Componente 2 / card de lancha aberta"
+    },
+    {
+      "capture_index": 12,
+      "source_filename": "NLYJyib515G9q_eiE-L87pK6lG6A2fUUwO55qGnoisldwyfhncmyM4v_0L4fvr6XVu29DV_nbvb-2QN0N50F6NTKiDhSRs-wRFsBIseIdlmUKTm3-uHUP9fP9hCdN7_a8JU.jpg",
+      "editorial_filename": "lancha-aberta-em-velocidade.jpg",
+      "description": "Imagem de referência 12",
+      "width": 488,
+      "height": 353,
+      "bytes": 33813,
+      "sha256": "37cedebb71f0f06b64b4529124d90e9f516b4b9ef77544dd1dc2cb765a787f6a",
+      "duplicate_of_capture_index": 11,
+      "selected_for_editorial": false,
+      "editorial_notes": "Não selecionada para inserção no texto"
+    },
+    {
+      "capture_index": 13,
+      "source_filename": "SPoCoKUx4qGAEy0MQ4vNPt-nhf1Rigss67B3tJMMRNPnlJLCac_nbQ7KkQAHk6lmNbmaB2IAq54NuEdvRSG_InZrMR9nxD-5aCsrNlFveFusdPBwVQOyd9TZkjCl1avcKEt.jpg",
+      "editorial_filename": "diagrama-formas-de-casco-vista-superior.jpg",
+      "description": "Diagrama de formas de casco em vista superior",
+      "width": 1630,
+      "height": 860,
+      "bytes": 56415,
+      "sha256": "682e38b59b2107173b5554eb6c9449e68d0b1f30177879aee3ee3b9d6f2ad9ba",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Referência técnica complementar; não substitui perfis hidrodinâmicos"
+    },
+    {
+      "capture_index": 14,
+      "source_filename": "TKP0tqsfHeFT6xbTdigzxqOLhuYUkp4c6MhmQWbPP_5yTRk4r87FDqnSBedFzAx7g4Te76Wk3Yetrk_B6AHIVUiz2vLsBUcwk8KJjHPgex2NmDsbZiJZv_DPrZ9O116nvCQ.jpg",
+      "editorial_filename": "conjunto-motor-transmissao-centro-rabeta.jpg",
+      "description": "Conjunto de motor e transmissão",
+      "width": 1068,
+      "height": 801,
+      "bytes": 88715,
+      "sha256": "a97afe3bbd4e789bc720cb4f074216892cff3c03e904b4bf81104420b9da078d",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 4 — motor centro-rabeta; identificação visual aproximada"
+    },
+    {
+      "capture_index": 15,
+      "source_filename": "YmRn-RctRRgLz1pZDv-l3xtTToYQjdVKVPaOn1lGU1rIlwj9L0KokbaEuzn8cpe4w1KFwVIr05qFmzFJCba5P3nTNR7aLEdpCHnKUFPlmDgMdiZO4hQ0RFjPUrMifXbUxMb.jpg",
+      "editorial_filename": "veleiro-cruzeiro-em-mar-aberto.jpg",
+      "description": "Veleiro de cruzeiro",
+      "width": 1147,
+      "height": 860,
+      "bytes": 179285,
+      "sha256": "79c3fed66925c7b957d8b59cb4f5a311071d0fd9716961b6f41e4226fb52e5ef",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": false,
+      "editorial_notes": "Referência complementar de veleiros"
+    },
+    {
+      "capture_index": 16,
+      "source_filename": "b_DlDnxrcXp7bGZvuKgvUQEiLxQ5AVX9aQVxwB53I9hNT9O5QXHzfjF-JPAttpUd59D8kpEvzEK2uz_w2vKF_AIZEKQg-oIEMsLKc35kxtxWbNP0lSvgfS7cX8aF6Kz41gb.jpg",
+      "editorial_filename": "catamara-a-vela.jpg",
+      "description": "Catamarã à vela",
+      "width": 900,
+      "height": 600,
+      "bytes": 78672,
+      "sha256": "84655286a05d05a4fc5ef43c7077c82ca31a506d8e3f5a3081a0eb2a39ca95ea",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 5 e card de catamarã"
+    },
+    {
+      "capture_index": 17,
+      "source_filename": "c7W0drocUyzvhE_URsQlYVKlrAuD5teEY-yeJ0z0cxREWDIYqK-JfHQMdr-9oyBTbxBFkl3DC9DSRZeX9YVdGAc5zNpFcGOB7E63W-soBVV0C_Rn7uZFnPNY833XoMvp0C-.jpg",
+      "editorial_filename": "veleiro-monocasco-em-navegacao.jpg",
+      "description": "Veleiro monocasco em navegação",
+      "width": 1290,
+      "height": 860,
+      "bytes": 125204,
+      "sha256": "5376d612537004cebb0089d9e644ab8b4704de68b19cb040850e81ab33adefc6",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Card de veleiro"
+    },
+    {
+      "capture_index": 18,
+      "source_filename": "d65TyP94cQABc48GxFbsC7U5x0T_kzSFc4fnCR1h29nFPTSqHTkUa7AhlQcnBHLDRPr1FyKpBu4Zs-P2etr2cfTZ28P8rE157qbK9Fs5krSN9GkfKnftZJCtZi_wisIpdRp.jpg",
+      "editorial_filename": "motor-de-popa-instalado.jpg",
+      "description": "Motor de popa instalado na embarcação",
+      "width": 1290,
+      "height": 860,
+      "bytes": 86409,
+      "sha256": "9894da99521cabf40914fef641150261c852b0ab7a9283524cf9c247cee8725c",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 4 — motor de popa"
+    },
+    {
+      "capture_index": 19,
+      "source_filename": "dq3yIe_uJLX3oHRMYbfG7-OgjrcKYrATXrOivHuQJPzscSgSnYXtrAyiGrFMOoVj-10JBgVI3ReXewAHDqWmA_xajURdM1bm3e5YrmDJYECNiu_Pa5EXR0Zsug-Ob9oOhLd.jpg",
+      "editorial_filename": "diagrama-casco-deslocamento.jpg",
+      "description": "Diagrama de casco em condição de deslocamento",
+      "width": 1024,
+      "height": 935,
+      "bytes": 56259,
+      "sha256": "078f17e0e07b653cf6264a4c87cca9e831c5fa2ae53da82fa0f8619962e7697a",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 8 — casco de deslocamento; conferir rigor técnico do desenho"
+    },
+    {
+      "capture_index": 20,
+      "source_filename": "iLHO39bwQI2MLVnWCJtckujydl3cfFt9k5NNRAykm7cDmP1DXtUnBNxByyqD3A0v_VHcJR6zXwVR1fjqrscTI3hcRSOE8kw8w5yuzBnSpEg87wJESABTtKcazKWWOlnnrOU.jpg",
+      "editorial_filename": "corte-tecnico-transmissao-centro-rabeta.jpg",
+      "description": "Corte técnico de conjunto de transmissão",
+      "width": 600,
+      "height": 473,
+      "bytes": 25057,
+      "sha256": "0f8252de5a11cefb37f1d646f63a28ab1954d32f2cda0a00edbed9afd10f34c4",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 4 — centro-rabeta"
+    },
+    {
+      "capture_index": 21,
+      "source_filename": "irVzCY4Rt2udzwelY4rwPbO94g-KIBmK6fQ7h6wylDX8qwRbLSh0eduJPnsTVSH9GWZiJIezF5KTyuzcHwFPmT4AI4hSzVfTvkQK97tBfjHMyQmO6aMkqKiLQmUPG_vhhru.jpg",
+      "editorial_filename": "lancha-cabinada-cruzeiro.jpg",
+      "description": "Lancha cabinada de cruzeiro",
+      "width": 1290,
+      "height": 860,
+      "bytes": 143706,
+      "sha256": "d3daf3292224c2a72d36bc687d0f46994b222e563a32dc85a4216b420e0cab7d",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 2 / card de lancha cabinada"
+    },
+    {
+      "capture_index": 22,
+      "source_filename": "jqZipoOEs005t_hdCIw0BpMO8NIKpa52-W2ShctUTbAsUT_lzh7id6wJJmu7OC-HWsBg0u5K_l8917erv08wBXTdzgkl7MMsitfarjaqw6Y0hFciwaOORhNkVIbOskC40-d.jpg",
+      "editorial_filename": "diagrama-casco-semiplanante.jpg",
+      "description": "Diagrama de casco semiplanante",
+      "width": 1440,
+      "height": 755,
+      "bytes": 44142,
+      "sha256": "a9836ad71e1f20a4b7b3d1be7fe1a2bbbff8ffef14988dc413a2684f520a4d3c",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 10 — casco semiplanante"
+    },
+    {
+      "capture_index": 23,
+      "source_filename": "k4K8-XCtro_nJIs9rZIV01b7wHVyOkkepAAdY5F5nukj1wopkzHbcFH1Z0hsH2AsI9LUzUgTO0g09O9lN7m2YjhmfeDvrJuew_pgd7pS27SzA46459xKAXtkSi9mwvGkMPA.jpg",
+      "editorial_filename": "diagrama-propulsao-jato-agua.jpg",
+      "description": "Diagrama de propulsão por jato de água",
+      "width": 700,
+      "height": 420,
+      "bytes": 17866,
+      "sha256": "130a01c9c8e816e8686513edfa0022cf63286a58dfdf280b3a065c1313ccc49b",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 7 — propulsão por jato d’água; confirmar aplicabilidade específica à moto aquática"
+    },
+    {
+      "capture_index": 24,
+      "source_filename": "s58055TBtI2ONK2RRXKw_nAujjILQuHf6kqg9penNo8U5biV_YNlpjdGOtbrcVWG-ffCCwmNt4pqMTdfTdb-NM0pIhHz7YXA-Kc_k_gaWIEiy3fBZpODCZt0LbHA7D-k5Fb.jpg",
+      "editorial_filename": "lancha-aberta-passeio.jpg",
+      "description": "Lancha aberta de passeio",
+      "width": 800,
+      "height": 533,
+      "bytes": 61637,
+      "sha256": "cc695140a3a8a263a2d8627cfd6b889599d022bae1d63bfc8e50dc90a0ae1714",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": false,
+      "editorial_notes": "Referência complementar / card de lancha aberta"
+    },
+    {
+      "capture_index": 25,
+      "source_filename": "tXFVVYwdpNtAvPZAJ_CqCeyEaM-Kp3yxRNUzzDl_SLgL1IDt5SGawRZDIcKDjD_uS3xGSnT65iEN5pWI3jiQ3cI_qEckWPd_By7I3HjhH-805NGdm8ZcUVFwEAyW7EmyEvrUxHnn3u.jpg",
+      "editorial_filename": "barco-aluminio-pesca.jpg",
+      "description": "Barco de alumínio para pesca",
+      "width": 768,
+      "height": 576,
+      "bytes": 96934,
+      "sha256": "4c17cf5a1e47354b75710b61dceddbc8316c923b33f3cf3dd771568e9c67bfc5",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 1 e card de barco de alumínio"
+    },
+    {
+      "capture_index": 26,
+      "source_filename": "ufvEJU5HNEH8cLi1OHaxGtUcU3P1rVHbgpvrXk_DXuaUtvEP9TG91y4hD4um7EX05c6ip34yTsIthLSWUMX8ZYgrjo6IVW5ioQBcFjC0bjoBX_S2Hl9dIOv3MLVuf-Kv5WY.jpg",
+      "editorial_filename": "moto-aquatica.jpg",
+      "description": "Moto aquática",
+      "width": 800,
+      "height": 600,
+      "bytes": 28530,
+      "sha256": "dc4903a6c3d0f1c93aa1042573694fe5fbc991b7300663aeb9dc0373cbf9e52a",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 7 e card de moto aquática"
+    },
+    {
+      "capture_index": 27,
+      "source_filename": "vLq9-ONi_D0yuDtJMtL6uaFFvKt6m0nLJ8pwq_rmWQ9qZ6ubZbGwRt7f8ChIwIx9GL0FugkVdkz5oX4_nc2yVIT6wT5_nkp3cUSdIru5Sq6BOqgjn6NM3sG0UjtcOIxZb1G.jpg",
+      "editorial_filename": "iate-motorizado-grande-porte.jpg",
+      "description": "Iate motorizado de grande porte",
+      "width": 1529,
+      "height": 860,
+      "bytes": 144552,
+      "sha256": "6cd371f6d02b9ae2e78a4668aaf7fe21e17d19a608fd4f1cdc9e36ea56f7e933",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 3 — iates"
+    },
+    {
+      "capture_index": 28,
+      "source_filename": "vQv23SxGFm-qod2C-SvS80SBaSzdPys991CKJBwmFCJhVnEPI2xZ3f5Pbac8UIuGniGYtJgRSm7l3K7kLIhVinmPbzuzjAJqnouaSM03LGAEijGpdQ-uKb3OnyjvZwadWMY.jpg",
+      "editorial_filename": "lancha-aberta-bowrider.jpg",
+      "description": "Lancha aberta tipo bowrider",
+      "width": 1002,
+      "height": 627,
+      "bytes": 77470,
+      "sha256": "a43b73315a546e431645211482e75c2582b20437616a6c8b96155fff9a9be71e",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 2 e card de lancha aberta"
+    },
+    {
+      "capture_index": 29,
+      "source_filename": "vuH9TM9x3L-Gi5sJIMgkNaHS5ra1IZen9KTkhwlxhD1GFwwMd_WJHQQb-_oHw97l-H9iZcTY9YKaQVCOrldSRdfzpEres0UZjukUOTbqVMdw9uMUA0s0ixuHlmZlmoSosib.jpg",
+      "editorial_filename": "catamara-a-vela-vista-lateral.jpg",
+      "description": "Catamarã à vela em vista lateral",
+      "width": 1068,
+      "height": 712,
+      "bytes": 86801,
+      "sha256": "8763335b0213e58f887dedb9f1564467541106e878116ee1948b460c106ad6f6",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 5 e 11; card de catamarã"
+    },
+    {
+      "capture_index": 30,
+      "source_filename": "xcYmOk9LsvmjDG27TPE19UESV1Cc-zhlkzNMhbZvTq2AwTSZRmUMJRuxo1E04-VTJIndU5FKRqV2dWKN1OCLJyEVclIQue2TJK1gSVmBysA8BruQqnkTwIQDJHBhuR4uzUP.jpg",
+      "editorial_filename": "bote-inflavel-com-motor.jpg",
+      "description": "Bote inflável com motor",
+      "width": 1285,
+      "height": 860,
+      "bytes": 165879,
+      "sha256": "4f0b9581b8212e39ee601f282a2df88c7df9ec4b638c0ba3d8f8f6982f956e5e",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 1 — embarcações miúdas"
+    },
+    {
+      "capture_index": 31,
+      "source_filename": "xv6ZaTh7D2vT9R58jKUUNv72abzXbNzqLu1rvax6D-0QPanv6x0GBRsz2ZD7A8p3-ISE-h0_aRKaFIXbrncKWezxwGW2wtkqw4fFFWZHFWTgQ-Wgy0XxJ1lRpJm0slZCXd-.jpg",
+      "editorial_filename": "prancha-stand-up-paddle.jpg",
+      "description": "Prancha de stand-up paddle",
+      "width": 1200,
+      "height": 800,
+      "bytes": 105555,
+      "sha256": "520551836ff0f15f70257486901375ba7092bd3b65d18092a1993837cea92594",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": true,
+      "editorial_notes": "Componente 6 — propulsão humana"
+    },
+    {
+      "capture_index": 32,
+      "source_filename": "zcTnqJkjdC_M0Vf9UynMIGQilRsxP1FIY9xBmsI6PBYCiaTW9Mieh7FAteEIs5yPWhsAIeNJdR1cTC3szywoFTUFhcRvA9OoDBC69EdV3MIqXaDqdlGVqda1FAgZl1dzpK1.jpg",
+      "editorial_filename": "pequeno-barco-motorizado-pesca.jpg",
+      "description": "Pequeno barco motorizado",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 109212,
+      "sha256": "20ea1c1f1f90b223a6c7e10c732aeeaf2679fcca0b1e5ec4cc7e42b5b9054e97",
+      "duplicate_of_capture_index": null,
+      "selected_for_editorial": false,
+      "editorial_notes": "Referência complementar; confirmar se classificar como barco de alumínio"
+    }
+  ],
+  "limitations": [
+    "Componentes 4, 7, 8, 9 e 11 têm ressalvas de correspondência técnica.",
+    "Não foi identificada uma imagem técnica inequívoca de motor de centro isolado.",
+    "A imagem usada no componente 9 é fotografia de lancha em velocidade, não diagrama de perfil de casco planante.",
+    "As imagens são capturas de resultados visuais; direitos de reprodução comercial não foram verificados."
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "section": "1.3 Tipos e classificação das embarcações",
+  "module": "M01",
+  "source_file": "1.3-Tipos-e-classificacao-das-embarcacoes-fonte-DIL.md",
+  "component_count": 18,
+  "image_components": [
+    {
+      "component_id": "img-01",
+      "component_type": "AsyncImageGroup",
+      "section_heading": "1.3.2 Classificação quanto ao porte",
+      "queries": [
+        "small aluminum fishing boat inland lake Brazil",
+        "small inflatable recreational dinghy outboard motor",
+        "traditional canoe calm river"
+      ],
+      "original_component": "<AsyncImageGroup query={[\"small aluminum fishing boat inland lake Brazil\",\"small inflatable recreational dinghy outboard motor\",\"traditional canoe calm river\"]} aspectRatio=\"5:4\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-02",
+      "component_type": "AsyncImageGroup",
+      "section_heading": "1.3.2 Classificação quanto ao porte",
+      "queries": [
+        "recreational motorboat open bow boat",
+        "small cabin cruiser motorboat",
+        "recreational fishing boat offshore"
+      ],
+      "original_component": "<AsyncImageGroup query={[\"recreational motorboat open bow boat\",\"small cabin cruiser motorboat\",\"recreational fishing boat offshore\"]} aspectRatio=\"5:4\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-03",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.2 Classificação quanto ao porte",
+      "queries": [
+        "large luxury recreational motor yacht at sea side view"
+      ],
+      "original_component": "<AsyncImage query=\"large luxury recreational motor yacht at sea side view\" aspectRatio=\"16:9\" width=\"100%\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-04",
+      "component_type": "AsyncImageGroup",
+      "section_heading": "1.3.3 Classificação quanto ao tipo de propulsão",
+      "queries": [
+        "outboard motor mounted on small recreational boat transom",
+        "inboard marine engine motorboat technical view",
+        "sterndrive inboard outboard marine engine cutaway"
+      ],
+      "original_component": "<AsyncImageGroup query={[\"outboard motor mounted on small recreational boat transom\",\"inboard marine engine motorboat technical view\",\"sterndrive inboard outboard marine engine cutaway\"]} aspectRatio=\"5:4\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-05",
+      "component_type": "AsyncImageGroup",
+      "section_heading": "1.3.3 Classificação quanto ao tipo de propulsão",
+      "queries": [
+        "monohull recreational sailing yacht under sail",
+        "sailing catamaran twin hull",
+        "small sport sailing dinghy"
+      ],
+      "original_component": "<AsyncImageGroup query={[\"monohull recreational sailing yacht under sail\",\"sailing catamaran twin hull\",\"small sport sailing dinghy\"]} aspectRatio=\"5:4\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-06",
+      "component_type": "AsyncImageGroup",
+      "section_heading": "1.3.3 Classificação quanto ao tipo de propulsão",
+      "queries": [
+        "recreational kayak on calm water",
+        "rowing boat recreational lake",
+        "stand up paddle board water"
+      ],
+      "original_component": "<AsyncImageGroup query={[\"recreational kayak on calm water\",\"rowing boat recreational lake\",\"stand up paddle board water\"]} aspectRatio=\"5:4\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-07",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.3 Classificação quanto ao tipo de propulsão",
+      "queries": [
+        "personal watercraft jet propulsion water jet propulsion technical cutaway diagram"
+      ],
+      "original_component": "<AsyncImage query=\"personal watercraft jet propulsion water jet propulsion technical cutaway diagram\" aspectRatio=\"16:9\" width=\"100%\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-08",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.4 Classificação quanto ao formato do casco",
+      "queries": [
+        "displacement hull motor yacht underwater side profile technical illustration"
+      ],
+      "original_component": "<AsyncImage query=\"displacement hull motor yacht underwater side profile technical illustration\" aspectRatio=\"16:9\" width=\"100%\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-09",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.4 Classificação quanto ao formato do casco",
+      "queries": [
+        "planing hull speedboat side profile hydrodynamic plane technical illustration"
+      ],
+      "original_component": "<AsyncImage query=\"planing hull speedboat side profile hydrodynamic plane technical illustration\" aspectRatio=\"16:9\" width=\"100%\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-10",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.4 Classificação quanto ao formato do casco",
+      "queries": [
+        "semi displacement hull motor yacht underwater profile technical illustration"
+      ],
+      "original_component": "<AsyncImage query=\"semi displacement hull motor yacht underwater profile technical illustration\" aspectRatio=\"16:9\" width=\"100%\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-11",
+      "component_type": "AsyncImageGroup",
+      "section_heading": "1.3.4 Classificação quanto ao formato do casco",
+      "queries": [
+        "catamaran hull underwater twin hull profile",
+        "recreational catamaran sailing boat side view"
+      ],
+      "original_component": "<AsyncImageGroup query={[\"catamaran hull underwater twin hull profile\",\"recreational catamaran sailing boat side view\"]} aspectRatio=\"5:4\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-12",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "open bow recreational speedboat boat"
+      ],
+      "original_component": "<AsyncImage query=\"open bow recreational speedboat boat\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-13",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "cabin cruiser recreational motorboat"
+      ],
+      "original_component": "<AsyncImage query=\"cabin cruiser recreational motorboat\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-14",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "Brazilian aluminum fishing boat motor outboard"
+      ],
+      "original_component": "<AsyncImage query=\"Brazilian aluminum fishing boat motor outboard\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-15",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "recreational rigid inflatable boat RIB motorboat"
+      ],
+      "original_component": "<AsyncImage query=\"recreational rigid inflatable boat RIB motorboat\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-16",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "recreational sailing yacht monohull"
+      ],
+      "original_component": "<AsyncImage query=\"recreational sailing yacht monohull\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-17",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "recreational sailing catamaran twin hull yacht"
+      ],
+      "original_component": "<AsyncImage query=\"recreational sailing catamaran twin hull yacht\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    },
+    {
+      "component_id": "img-18",
+      "component_type": "AsyncImage",
+      "section_heading": "1.3.5 Principais tipos de embarcações de esporte e recreio",
+      "queries": [
+        "personal watercraft jet ski side view"
+      ],
+      "original_component": "<AsyncImage query=\"personal watercraft jet ski side view\" aspectRatio=\"5:4\" maxWidth=\"116px\"/>",
+      "status": "aguardando captura e associação visual"
+    }
+  ],
+  "notes": [
+    "Os AsyncImageGroup podem produzir mais de uma imagem; o número de imagens capturadas pode ser superior ao número de componentes.",
+    "A captura de URLs no navegador identifica imagens dentro da mensagem da seção, mas não prova automaticamente a correspondência individual com cada componente DIL.",
+    "Não renomear nem substituir imagens até concluir a conferência visual."
+  ]
+}

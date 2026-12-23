@@ -1,0 +1,14 @@
+{
+  "section": "1.3 Tipos e classificação das embarcações",
+  "editorial_markdown": "1.3-Tipos-e-classificacao-das-embarcacoes-editorial.md",
+  "source_markdown": "1.3-Tipos-e-classificacao-das-embarcacoes-fonte-DIL.md",
+  "assets_count": 30,
+  "markdown_image_references": 30,
+  "missing_image_references": [],
+  "capture_archive_files": [
+    "capturar-imagens-1.3-console.js",
+    "dil-image-manifest.json",
+    "captura-contexto-imagens-1.3.json"
+  ],
+  "validation": "passed"
+}

@@ -1,0 +1,16 @@
+# Large ChatGPT export archives (exceeds GitHub 100MB limit)
+chatgpt-export-*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

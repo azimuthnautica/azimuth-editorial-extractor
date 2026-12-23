@@ -1,0 +1,10 @@
+INSTALACAO DA SECAO 1.3
+
+1. Extraia esta pasta dentro de M01.
+2. O destino final deve ser M01/1.3-Tipos-e-classificacao-das-embarcacoes/.
+3. Esta pasta contem a versao editorial, a fonte DIL, assets e manifestos.
+4. A pasta _archive contem os arquivos de captura e auditoria de origem (sem os nomes longos dos arquivos JPEG brutos).
+5. Nao apague a pasta anterior ate conferir a nova versao editorial e os assets.
+
+Arquivo principal para composicao: 1.3-Tipos-e-classificacao-das-embarcacoes-editorial.md
+Arquivo-fonte: 1.3-Tipos-e-classificacao-das-embarcacoes-fonte-DIL.md
