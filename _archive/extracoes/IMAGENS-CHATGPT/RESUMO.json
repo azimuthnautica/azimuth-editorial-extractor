@@ -1,0 +1,11 @@
+{
+  "zip": "D:\\projects\\azimuthnautica\\azimuth-editorial-extractor\\chatgpt-export-2026-12-20.zip",
+  "entradas_zip": 1029,
+  "imagens_detectadas": 328,
+  "imagens_unicas": 313,
+  "duplicatas": 15,
+  "referencias_de_midia": 2066,
+  "erros": 0,
+  "conversation_filter": [],
+  "nota": "Referências JSON não garantem que o binário correspondente esteja incluído no ZIP. Consultas DIL AsyncImage não são URLs nem arquivos binários."
+}

@@ -1,0 +1,215 @@
+{
+  "secao": "1.4",
+  "total": 52,
+  "baixadas": 0,
+  "falhas": [
+    {
+      "arquivo": "1.4-img-001",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-002",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-003",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-004",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-005",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-006",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-007",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-008",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-009",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-010",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-011",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-012",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-013",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-014",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-015",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-016",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-017",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-018",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-019",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-020",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-021",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-022",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-023",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-024",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-025",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-026",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-027",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-028",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-029",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-030",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-031",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-032",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-033",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-034",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-035",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-036",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-037",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-038",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-039",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-040",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-041",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-042",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-043",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-044",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-045",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-046",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-047",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-048",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-049",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-050",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-051",
+      "erro": "TypeError: Failed to fetch"
+    },
+    {
+      "arquivo": "1.4-img-052",
+      "erro": "TypeError: Failed to fetch"
+    }
+  ]
+}

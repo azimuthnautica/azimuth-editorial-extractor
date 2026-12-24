@@ -1,0 +1,12 @@
+AZIMUTH — RECUPERAÇÃO DE IMAGENS DA SEÇÃO 1.4
+
+Este pacote contém as 23 imagens aprovadas na auditoria visual.
+- galeria-1.4.html: galeria com prévias e links para abrir cada imagem original.
+- inventario-1.4.csv: inventário com nome sugerido, URL e dimensões.
+- captura-1.4.json: dados completos da captura.
+
+IMPORTANTE
+Os binários ainda não foram baixados. O navegador bloqueou fetch cross-origin (CORS).
+Abra galeria-1.4.html em um navegador conectado à internet. Clique em "Abrir imagem original".
+Na aba da imagem, use Ctrl+S ou botão direito > Salvar imagem como...
+Use os nomes sugeridos no CSV: 1.4-img-001.jpg até 1.4-img-023.jpg.

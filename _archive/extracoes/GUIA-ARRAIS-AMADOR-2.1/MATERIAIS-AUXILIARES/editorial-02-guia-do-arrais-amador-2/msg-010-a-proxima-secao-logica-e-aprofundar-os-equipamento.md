@@ -1,0 +1,1 @@
+A próxima seção lógica é aprofundar os equipamentos de salvatagem, começando pelos coletes salva-vidas. Não localizei o sumário editorial definitivo na Biblioteca; portanto, não vou afirmar que esse é o título original previsto. Vou manter a sequência didática e a numeração provisória.

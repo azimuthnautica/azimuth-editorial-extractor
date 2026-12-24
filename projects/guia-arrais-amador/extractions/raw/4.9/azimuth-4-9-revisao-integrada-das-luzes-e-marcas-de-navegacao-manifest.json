@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.2.0",
+  "generatedAt": "2026-12-24T15:01:59.812Z",
+  "section": {
+    "number": "4.9",
+    "title": "Revisão integrada das luzes e marcas de navegação"
+  },
+  "source": {
+    "url": "https://chatgpt.com/g/g-p-699dc8dd226081919229123eca635106-azimuth-nautica/c/6b0adf53-0c38-83ea-a20b-ec797293d37e",
+    "conversationId": "6b0adf53-0c38-83ea-a20b-ec797293d37e",
+    "pageTitle": "Editorial 02 - Arrais-Amador (M1-M4)"
+  },
+  "statistics": {
+    "method": "progressive-dom-scroll",
+    "scrollContainer": {
+      "className": "fG6qEo6v thread-scroll-container peer/transcript overflow-x-hidden contain-pane-overscroll overscroll-y-contain browser:overscroll-y-auto outline-none h-full active:[scroll-padding-bottom:calc(var(--thread-scroll-padding-bottom,0px)-var(--spacing)*4)] [&:has([data-thread-scroll-footer='true']:focus-within)]:[scroll-padding-bottom:0px] wYmJMwYj electron:[scrollbar-gutter:stable_both-edges] G_Rl6MTM",
+      "initialScrollTop": 110005,
+      "initialScrollHeight": 129275,
+      "finalScrollHeight": 441071
+    },
+    "directions": [
+      {
+        "direction": "up",
+        "steps": 694,
+        "finalScrollTop": 0,
+        "finalScrollHeight": 441071
+      },
+      {
+        "direction": "down",
+        "steps": 724,
+        "finalScrollTop": 440306,
+        "finalScrollHeight": 441071
+      }
+    ],
+    "totalSteps": 1418,
+    "messageCount": 41,
+    "imageCount": 465,
+    "linkCount": 231,
+    "excludedMessageCount": 2,
+    "roleCounts": {
+      "user": 14,
+      "assistant": 27
+    }
+  },
+  "files": [
+    "conversation.json",
+    "images.csv",
+    "manifest.json"
+  ],
+  "notes": [
+    "Captura bruta da interface original.",
+    "Nenhuma classificação editorial automática foi realizada.",
+    "URLs foram registradas, mas os arquivos binários das imagens não foram baixados.",
+    "Mensagens fora dos papéis user e assistant foram registradas separadamente."
+  ]
+}
