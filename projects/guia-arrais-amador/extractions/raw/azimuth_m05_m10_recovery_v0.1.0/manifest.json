@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1.0",
+  "project": "Azimuth Editorial Extractor",
+  "extraction_id": "guia-arrais-amador-m5-m10-export-2026-12-20-v0.1.0",
+  "source_archive": "chatgpt-export-2026-12-20.zip",
+  "source_archive_bytes": 398531922,
+  "conversation_title": "Editorial 02 — Guia do Arrais-Amador (2)",
+  "conversation_id": "6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855",
+  "source_json": "conversations-002.json",
+  "mapping_node_count": 318,
+  "main_chain_node_count": 318,
+  "boundary_phrase": "Próxima etapa: consolidação editorial e revisão técnica",
+  "boundary_chain_index": 265,
+  "boundary_message_id": "66beb68e-35e8-45d4-bc2f-de7f96e6812e",
+  "boundary_message_text_length": 14094,
+  "boundary_inclusive": true,
+  "visible_messages_included": 136,
+  "user_messages_included": 68,
+  "assistant_messages_included": 68,
+  "assistant_message_files": 68,
+  "section_files": 96,
+  "numbered_section_files": 32,
+  "unsectioned_assistant_files": 38,
+  "preamble_files": 26,
+  "archive_image_files_extracted": 0,
+  "archive_image_bytes_extracted": 0,
+  "notes": [
+    "Recorte da cadeia principal inclui todos os nós até a mensagem-limite, inclusive, preservando nós técnicos no JSON-fonte.",
+    "Transcrição editorial inclui apenas mensagens textuais visíveis de usuário e assistente; pensamentos e resumos internos não foram inseridos no manuscrito.",
+    "Mensagens posteriores à fronteira foram excluídas.",
+    "Cinco anexos explicitamente associados a mensagens da conversa foram extraídos do ZIP e registrados em inventario-anexos.csv.",
+    "Nenhum arquivo de imagem binário foi associado diretamente a mensagens desta conversa pelo metadata.attachments; imagens exibidas pela interface podem não estar incluídas como anexos no export JSON."
+  ],
+  "main_chain_nodes_included": 266,
+  "raw_mapping_nodes_included": 266,
+  "conversation_attachments_extracted": 1,
+  "conversation_attachments": [
+    {
+      "message_id": "a26e6c1f-dcf9-4984-a0a5-61b4689b091d",
+      "role": "user",
+      "attachment_id": "file_00000000c580820e89197a2c3d765d40",
+      "original_name": "Texto colado.txt",
+      "mime_type": "text/plain",
+      "declared_size": 11767,
+      "archive_entry": "file_00000000c580820e89197a2c3d765d40.dat",
+      "file": "04-assets/file_00000000c580820e89197a2c3d765d40.txt",
+      "actual_size": 11767,
+      "sha256": "9aa0c3169c73e87eaeb61fd60e17abd218077601429fa27eb26b6a65558b7db2"
+    }
+  ]
+}

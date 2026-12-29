@@ -1,0 +1,23 @@
+{
+  "source_package": "azimuth-editorial-candidate-v0.1.0.zip",
+  "fragments": 345,
+  "statuses": {
+    "REVISAR_DESTINO": 71,
+    "CANDIDATO_CONSISTENTE": 104,
+    "REVISAR_SEGMENTACAO": 170
+  },
+  "module_fragment_counts": {
+    "SEM_CLASSIFICACAO": 71,
+    "1": 7,
+    "2": 11,
+    "3": 103,
+    "4": 20,
+    "5": 17,
+    "6": 19,
+    "7": 17,
+    "8": 53,
+    "10": 12,
+    "9": 15
+  },
+  "method": "Inventário não destrutivo de cabeçalhos; nenhum fragmento foi movido, editado, unido ou excluído."
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "application": "Azimuth Conversation Capture",
+    "version": "0.6.2",
+    "extractionId": "guia-arrais-amador-m5-m10-v0.6.0",
+    "conversationTitle": "Guia do Arrais-Amador — Módulos 05 a 10",
+    "startedAt": "2026-12-29T15:51:35.496Z",
+    "finishedAt": null,
+    "captureMethod": "incremental-scroll-indexeddb",
+    "captureStatus": "boundary_not_found",
+    "boundaryTitle": "Próxima etapa: consolidação editorial e revisão técnica",
+    "boundaryMessageId": null
+  },
+  "coverage": {
+    "coverageStatus": "boundary_not_found",
+    "boundaryFound": false,
+    "boundaryMessageId": null,
+    "initialBoundaryReached": true,
+    "bottomReached": true,
+    "checkpointCount": 1571,
+    "events": [
+      {
+        "at": "2026-12-29T16:17:45.177Z",
+        "type": "bottom_reached_without_boundary",
+        "steps": 1571
+      }
+    ],
+    "note": "boundary_found confirma apenas a ocorrência do título na mensagem capturada; não comprova ausência de mensagens omitidas pela virtualização do DOM."
+  },
+  "counts": {
+    "messageCount": 3,
+    "userMessageCount": 1,
+    "assistantMessageCount": 1,
+    "imageCount": 22,
+    "uniqueImageUrlCount": 14,
+    "linkCount": 7
+  },
+  "session": {
+    "startedAt": "2026-12-29T15:51:35.496Z",
+    "updatedAt": "2026-12-29T16:17:45.177Z",
+    "scrollTop": 661175
+  }
+}

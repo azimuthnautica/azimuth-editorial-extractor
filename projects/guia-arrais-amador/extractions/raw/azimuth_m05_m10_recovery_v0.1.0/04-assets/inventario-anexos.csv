@@ -1,0 +1,2 @@
+﻿message_id,role,attachment_id,original_name,mime_type,declared_size,archive_entry,file,actual_size,sha256
+a26e6c1f-dcf9-4984-a0a5-61b4689b091d,user,file_00000000c580820e89197a2c3d765d40,Texto colado.txt,text/plain,11767,file_00000000c580820e89197a2c3d765d40.dat,04-assets/file_00000000c580820e89197a2c3d765d40.txt,11767,9aa0c3169c73e87eaeb61fd60e17abd218077601429fa27eb26b6a65558b7db2

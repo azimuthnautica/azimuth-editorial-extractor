@@ -1,0 +1,26 @@
+[
+  {
+    "normalized_query": "colreg pilot vessel white over red all round lights diagram",
+    "occurrences": 2,
+    "component_ids": [
+      "6b0adf53-0c38-83ea-a20b-ec797293d37e:47733dbf-bd4a-4b6f-bbc0-f1b1b33eee4a:6602",
+      "6b0adf53-0c38-83ea-a20b-ec797293d37e:a12357b2-fbf7-4c72-86cd-aed0d686ea9f:4297"
+    ]
+  },
+  {
+    "normalized_query": "iala isolated danger buoy black red horizontal bands two black spheres",
+    "occurrences": 2,
+    "component_ids": [
+      "6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855:46a6be85-f441-4373-adb1-9c40037d7d2d:7160",
+      "6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855:5be0e94a-9525-469a-9f0c-9db623a21498:7770"
+    ]
+  },
+  {
+    "normalized_query": "red parachute distress flare at night maritime emergency",
+    "occurrences": 2,
+    "component_ids": [
+      "6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855:3bf14202-3c1f-4aeb-b4d2-dbb87bd50f87:1970",
+      "6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855:b2fb6879-a21f-48b8-92e1-23532350ee07:2887"
+    ]
+  }
+]

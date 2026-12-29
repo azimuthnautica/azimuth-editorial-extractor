@@ -1,0 +1,973 @@
+{
+  "diagnostic": "Azimuth DOM Diagnostic",
+  "version": "0.1.0",
+  "generatedAt": "2026-12-29T17:38:25.154Z",
+  "page": {
+    "title": "Editorial 02 - Arrais-Amador (M5 a M10)",
+    "url": "https://chatgpt.com/g/g-p-699dc8dd226081919229123eca635106-azimuth-nautica/c/6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855",
+    "pathname": "/g/g-p-699dc8dd226081919229123eca635106-azimuth-nautica/c/6b0e309b-6ad4-83e9-9a4d-b5b74c6ac855",
+    "readyState": "complete"
+  },
+  "viewport": {
+    "width": 589,
+    "height": 765,
+    "devicePixelRatio": 1
+  },
+  "documentScroll": {
+    "tag": "html",
+    "scrollTop": 0,
+    "scrollHeight": 765,
+    "clientHeight": 765
+  },
+  "body": {
+    "textLength": 46152,
+    "containsBoundaryTitle": false,
+    "beginning": "Pular para o conteúdo Editorial 02 - Arrais-Amador (M5 a M10) seg., 30 de nov. às 23:27 Você disse: CONTINUIDADE DO PROJETO EDITORIAL — E-BOOK 02: GUIA DO ARRAIS-AMADOR Estamos dando continuidade à produção do E-book 02 — Guia do Arrais-Amador, um material de apoio para candidatos à habilitação de Arrais-Amador, desenvolvido no contexto do projeto editorial de simulados náuticos da Azimuth. Você deverá assumir o papel de editor técnico especializado em navegação, legislação marítima, segurança d",
+    "ending": "Indeterminada Aprovação para produção Não aprovada Minha recomendação é não criar a v0.6.0 ainda. Primeiro precisamos investigar os dois conflitos usando os dados já capturados. Criar outra versão sem entender a causa seria continuar acumulando versões sem resolver o problema central. O próximo trabalho deve ser uma auditoria específica da ordenação: comparar sequence, absoluteTop, firstSeenDirection, firstSeenPass e transcriptKey das 41 mensagens, identificar os dois conflitos e verificar se a ordenação resultante corresponde à sequência efetiva da conversa. Depois disso, decidimos se é necessário corrigir o algoritmo ou apenas o critério de validação. Resposta mais recente"
+  },
+  "totalBodyElements": 5007,
+  "commonDataAttributes": [
+    {
+      "name": "data-d-component",
+      "count": 784
+    },
+    {
+      "name": "data-d-text-flow",
+      "count": 358
+    },
+    {
+      "name": "data-state",
+      "count": 256
+    },
+    {
+      "name": "data-variant",
+      "count": 110
+    },
+    {
+      "name": "data-size",
+      "count": 110
+    },
+    {
+      "name": "data-d-inline",
+      "count": 109
+    },
+    {
+      "name": "data-color",
+      "count": 107
+    },
+    {
+      "name": "data-pill",
+      "count": 106
+    },
+    {
+      "name": "data-d-direction",
+      "count": 93
+    },
+    {
+      "name": "data-uniform",
+      "count": 89
+    },
+    {
+      "name": "data-d-valign",
+      "count": 68
+    },
+    {
+      "name": "data-d-size",
+      "count": 67
+    },
+    {
+      "name": "data-d-marker-layout",
+      "count": 66
+    },
+    {
+      "name": "data-d-auto-spacing",
+      "count": 63
+    },
+    {
+      "name": "data-d-list-item-content",
+      "count": 54
+    },
+    {
+      "name": "data-d-default-strong",
+      "count": 47
+    },
+    {
+      "name": "data-d-has-height",
+      "count": 47
+    },
+    {
+      "name": "data-markdown-copy",
+      "count": 43
+    },
+    {
+      "name": "data-marquee-text",
+      "count": 41
+    },
+    {
+      "name": "data-marquee-content",
+      "count": 41
+    },
+    {
+      "name": "data-sidebar-archive-motion",
+      "count": 41
+    },
+    {
+      "name": "data-sidebar-project-container-id",
+      "count": 40
+    },
+    {
+      "name": "data-d-weight",
+      "count": 40
+    },
+    {
+      "name": "data-sidebar-archive-key",
+      "count": 38
+    },
+    {
+      "name": "data-d-has-width",
+      "count": 34
+    },
+    {
+      "name": "data-sidebar-drop-disabled",
+      "count": 28
+    },
+    {
+      "name": "data-theme",
+      "count": 28
+    },
+    {
+      "name": "data-sidebar-cycle-item",
+      "count": 26
+    },
+    {
+      "name": "data-spacing",
+      "count": 25
+    },
+    {
+      "name": "data-disabled",
+      "count": 23
+    },
+    {
+      "name": "data-loaded",
+      "count": 21
+    },
+    {
+      "name": "data-radix-collection-item",
+      "count": 20
+    },
+    {
+      "name": "data-sidebar-archive-chatgpt-id",
+      "count": 19
+    },
+    {
+      "name": "data-thread-title-trigger",
+      "count": 19
+    },
+    {
+      "name": "data-interactive-row-link",
+      "count": 19
+    },
+    {
+      "name": "data-discover",
+      "count": 19
+    },
+    {
+      "name": "data-thread-title",
+      "count": 19
+    },
+    {
+      "name": "data-sidebar-project-kind",
+      "count": 19
+    },
+    {
+      "name": "data-sidebar-project-mode",
+      "count": 19
+    },
+    {
+      "name": "data-sidebar-project-expandable",
+      "count": 19
+    },
+    {
+      "name": "data-app-action-sidebar-project-collapsed",
+      "count": 19
+    },
+    {
+      "name": "data-app-action-sidebar-project-id",
+      "count": 19
+    },
+    {
+      "name": "data-app-action-sidebar-project-label",
+      "count": 19
+    },
+    {
+      "name": "data-app-action-sidebar-project-row",
+      "count": 19
+    },
+    {
+      "name": "data-sidebar-row-label",
+      "count": 19
+    },
+    {
+      "name": "data-interactive-row-button",
+      "count": 19
+    },
+    {
+      "name": "data-sidebar-preview-action",
+      "count": 19
+    },
+    {
+      "name": "data-language",
+      "count": 19
+    },
+    {
+      "name": "data-d-inline-text",
+      "count": 17
+    },
+    {
+      "name": "data-d-hoverable",
+      "count": 13
+    },
+    {
+      "name": "data-d-truncate",
+      "count": 13
+    },
+    {
+      "name": "data-d-clamp-lines",
+      "count": 13
+    },
+    {
+      "name": "data-d-clip",
+      "count": 13
+    },
+    {
+      "name": "data-d-marker",
+      "count": 12
+    },
+    {
+      "name": "data-d-image-frame",
+      "count": 12
+    },
+    {
+      "name": "data-d-frame",
+      "count": 12
+    },
+    {
+      "name": "data-d-hover-zoom",
+      "count": 12
+    },
+    {
+      "name": "data-d-image-loading",
+      "count": 12
+    },
+    {
+      "name": "data-saved",
+      "count": 12
+    },
+    {
+      "name": "data-d-align",
+      "count": 12
+    },
+    {
+      "name": "data-no-autosize",
+      "count": 11
+    },
+    {
+      "name": "data-open",
+      "count": 11
+    },
+    {
+      "name": "data-sidebar-chatgpt-conversation-key",
+      "count": 10
+    },
+    {
+      "name": "data-d-column-sizing",
+      "count": 10
+    },
+    {
+      "name": "data-initial-home-action",
+      "count": 9
+    },
+    {
+      "name": "data-code-block",
+      "count": 9
+    },
+    {
+      "name": "data-code-block-controls",
+      "count": 9
+    },
+    {
+      "name": "data-code-block-source",
+      "count": 9
+    },
+    {
+      "name": "data-d-has-border",
+      "count": 8
+    },
+    {
+      "name": "data-icon-size",
+      "count": 7
+    },
+    {
+      "name": "data-sidebar-nav-list",
+      "count": 6
+    },
+    {
+      "name": "data-pinned-content-tab-drop-key",
+      "count": 6
+    },
+    {
+      "name": "data-transcript-key",
+      "count": 6
+    },
+    {
+      "name": "data-selected-text-overlay-target",
+      "count": 6
+    },
+    {
+      "name": "data-d-tabular-nums",
+      "count": 6
+    },
+    {
+      "name": "data-sidebar-archive-list",
+      "count": 5
+    },
+    {
+      "name": "data-markdown-text-style",
+      "count": 5
+    },
+    {
+      "name": "data-d-table-viewport",
+      "count": 5
+    },
+    {
+      "name": "data-d-dividers",
+      "count": 5
+    },
+    {
+      "name": "data-direction",
+      "count": 5
+    },
+    {
+      "name": "data-marquee-overflowing",
+      "count": 4
+    },
+    {
+      "name": "data-marquee-animatable",
+      "count": 4
+    },
+    {
+      "name": "data-pip-obstacle",
+      "count": 4
+    },
+    {
+      "name": "data-conversation-role",
+      "count": 4
+    },
+    {
+      "name": "data-chatgpt-search-unit-key",
+      "count": 4
+    },
+    {
+      "name": "data-chatgpt-search-message-ids",
+      "count": 4
+    },
+    {
+      "name": "data-content-search-unit-key",
+      "count": 4
+    },
+    {
+      "name": "data-markdown-text-tone",
+      "count": 4
+    },
+    {
+      "name": "data-d-text-decoration",
+      "count": 4
+    },
+    {
+      "name": "data-d-variant",
+      "count": 4
+    },
+    {
+      "name": "data-suppress-active-style",
+      "count": 3
+    },
+    {
+      "name": "data-app-shell-sidebar-toggle",
+      "count": 3
+    },
+    {
+      "name": "data-sidebar-destination",
+      "count": 3
+    },
+    {
+      "name": "data-tooltip-enablement-target",
+      "count": 3
+    },
+    {
+      "name": "data-sidebar-recents",
+      "count": 3
+    },
+    {
+      "name": "data-app-action-sidebar-section",
+      "count": 3
+    },
+    {
+      "name": "data-app-action-sidebar-section-collapsed",
+      "count": 3
+    },
+    {
+      "name": "data-app-action-sidebar-section-heading",
+      "count": 3
+    },
+    {
+      "name": "data-app-action-sidebar-section-toggle",
+      "count": 3
+    },
+    {
+      "name": "data-search-result-target",
+      "count": 3
+    }
+  ],
+  "selectorGroups": [
+    {
+      "selector": "[data-message-author-role]",
+      "count": 0,
+      "samples": []
+    },
+    {
+      "selector": "[data-message-id]",
+      "count": 0,
+      "samples": []
+    },
+    {
+      "selector": "[data-transcript-key]",
+      "count": 6,
+      "samples": [
+        {
+          "index": 0,
+          "tag": "div",
+          "selector": "div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb > div",
+          "attrs": {
+            "data-transcript-key": "user-message-o44jne-0",
+            "class": ""
+          },
+          "rect": {
+            "x": 26,
+            "y": -656408,
+            "top": -656408,
+            "bottom": -655798,
+            "width": 537,
+            "height": 610
+          },
+          "textLength": 8573,
+          "text": "Você disse: CONTINUIDADE DO PROJETO EDITORIAL — E-BOOK 02: GUIA DO ARRAIS-AMADOR Estamos dando continuidade à produção do E-book 02 — Guia do Arrais-Amador, um material de apoio para candidatos à habilitação de Arrais-Amador, desenvolvido no contexto do projeto editorial de simulados náuticos da Azimuth. Você deverá assumir o papel de editor técnico especial",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "l0nj51Mb",
+              "data-open": "true"
+            },
+            "selector": "div.relative.flex.flex-col > div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb"
+          }
+        },
+        {
+          "index": 1,
+          "tag": "div",
+          "selector": "div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb > div.Z62YojD_",
+          "attrs": {
+            "data-transcript-key": "chatgpt-reasoning-group-0",
+            "class": "Z62YojD_"
+          },
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "top": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "textLength": 36,
+          "text": "Continuou a pesquisaPesquisou na web",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "l0nj51Mb",
+              "data-open": "false",
+              "data-history-section": "recap:initial"
+            },
+            "selector": "div.relative.flex.flex-col > div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb"
+          }
+        },
+        {
+          "index": 2,
+          "tag": "div",
+          "selector": "div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb > div",
+          "attrs": {
+            "data-transcript-key": "c42cf56f-8ded-4786-990f-5785d7453dbc",
+            "data-turn-response": "answer",
+            "data-local-conversation-final-assistant": "true",
+            "class": ""
+          },
+          "rect": {
+            "x": 26,
+            "y": -655742,
+            "top": -655742,
+            "bottom": -644063,
+            "width": 537,
+            "height": 11679
+          },
+          "textLength": 14817,
+          "text": "ChatGPT disse: MÓDULO 05 — BALIZAMENTO MARÍTIMO BRASILEIRO E-BOOK 02 · GUIA DO ARRAIS-AMADOR · AZIMUTH Enquadramento técnico e normativo do módulo Antes de iniciar a redação, há uma distinção importante: balizamento marítimo não é simplesmente um conjunto de boias coloridas. É um sistema padronizado de sinais náuticos destinado a transmitir informações ao na",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "l0nj51Mb",
+              "data-open": "true"
+            },
+            "selector": "div.relative.flex.flex-col > div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb"
+          }
+        },
+        {
+          "index": 3,
+          "tag": "div",
+          "selector": "div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb > div",
+          "attrs": {
+            "data-transcript-key": "user-message-3o1qmz-0",
+            "class": ""
+          },
+          "rect": {
+            "x": 26,
+            "y": -2137,
+            "top": -2137,
+            "bottom": -1200,
+            "width": 537,
+            "height": 937
+          },
+          "textLength": 17577,
+          "text": "Você disse: azimuth-guia-arrais-amador-m1m4-v0.5.0-guia-arrais-amador-m1m4-v0.5.0-manifest.json Código azimuth-guia-arrais-amador-m1m4-v0.5.0-guia-arrais-amador-m1m4-v0.5.0-conversation.json Código Azimuth Guia Arrais Amador M1m4 V0 id messageId imageIndex src rawSrc alt title category naturalWidth naturalHeight renderedWidth renderedHeight complete loading ",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "l0nj51Mb",
+              "data-open": "true"
+            },
+            "selector": "div.relative.flex.flex-col > div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb"
+          }
+        },
+        {
+          "index": 4,
+          "tag": "div",
+          "selector": "div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb > div.Z62YojD_",
+          "attrs": {
+            "data-transcript-key": "chatgpt-reasoning-group-0",
+            "class": "Z62YojD_"
+          },
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "top": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "textLength": 16003,
+          "text": "Buscou arquivos do Azimuth Capture e inspecionou código PythonPythonimport json, csv, os, collections, statistics, pandas as pd base='/mnt/data/files' files=os.listdir(base) files Pythonimport json, csv, os, collections, statistics base='/mnt/data/files' files=os.listdir(base) files Resultado['azimuth-4-9-revisao-integrada-das-luzes-e-marcas-de-navegacao-ima",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "l0nj51Mb",
+              "data-open": "false",
+              "data-history-section": "recap:initial"
+            },
+            "selector": "div.relative.flex.flex-col > div.group.flex.flex-col > div.BAkky6Mb > div.l0nj51Mb"
+          }
+        },
+        {
+          "index": 5,
+          "tag": "div",
+          "selector": "div.BAkky6Mb > div > div.l0nj51Mb > div",
+          "attrs": {
+            "data-transcript-key": "assistant-message-0",
+            "data-turn-response": "answer",
+            "data-local-conversation-final-assistant": "true",
+            "class": ""
+          },
+          "rect": {
+            "x": 26,
+            "y": -1144,
+            "top": -1144,
+            "bottom": 2610,
+            "width": 537,
+            "height": 3754
+          },
+          "textLength": 5034,
+          "text": "ChatGPT disse: Recebi os quatro arquivos da captura v0.5.0 e fiz a auditoria estrutural do JSON, dos dois CSVs e do manifesto. Meu parecer: a v0.5.0 apresentou uma melhora importante em relação à v0.4.1, mas ainda não está aprovada para produção. A captura é consistente em vários aspectos, porém há uma pendência na validação da ordem cronológica. 1. Resultad",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "l0nj51Mb",
+              "data-open": "true"
+            },
+            "selector": "div.group.flex.flex-col > div.BAkky6Mb > div > div.l0nj51Mb"
+          }
+        }
+      ]
+    },
+    {
+      "selector": "[data-conversation-role]",
+      "count": 4,
+      "samples": [
+        {
+          "index": 0,
+          "tag": "h4",
+          "selector": "div.l0nj51Mb > div > div.BQZwFn7g > h4.sr-only.m-0.select-none",
+          "attrs": {
+            "class": "sr-only m-0 select-none focus-visible:not-sr-only focus-visible:outline-2 focus-visible:outline-ring print:not-sr-only print:mt-4 print:mb-2 print:text-xs print:leading-normal print:font-bold print:group-data-[print-form",
+            "data-conversation-role": "user"
+          },
+          "rect": {
+            "x": 26,
+            "y": -656408,
+            "top": -656408,
+            "bottom": -656407,
+            "width": 1,
+            "height": 1
+          },
+          "textLength": 11,
+          "text": "Você disse:",
+          "childCount": 2,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "BQZwFn7g"
+            },
+            "selector": "div.BAkky6Mb > div.l0nj51Mb > div > div.BQZwFn7g"
+          }
+        },
+        {
+          "index": 1,
+          "tag": "h4",
+          "selector": "div > div.BQZwFn7g > div > h4.sr-only.m-0.select-none",
+          "attrs": {
+            "class": "sr-only m-0 select-none focus-visible:not-sr-only focus-visible:outline-2 focus-visible:outline-ring print:not-sr-only print:mt-4 print:mb-2 print:text-xs print:leading-normal print:font-bold print:group-data-[print-form",
+            "data-conversation-role": "assistant"
+          },
+          "rect": {
+            "x": 26,
+            "y": -655742,
+            "top": -655742,
+            "bottom": -655741,
+            "width": 1,
+            "height": 1
+          },
+          "textLength": 14,
+          "text": "ChatGPT disse:",
+          "childCount": 2,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "data-final-response": "",
+              "data-content-search-unit-key": "ba11c5a2-e475-4abc-b965-6dc50944a10d:2:assistant",
+              "data-chatgpt-assistant-response": "",
+              "data-chatgpt-search-unit-key": "ba11c5a2-e475-4abc-b965-6dc50944a10d:2:assistant",
+              "data-chatgpt-search-message-ids": "c42cf56f-8ded-4786-990f-5785d7453dbc c42cf56f-8ded-4786-990f-5785d7453dbc"
+            },
+            "selector": "div.l0nj51Mb > div > div.BQZwFn7g > div"
+          }
+        },
+        {
+          "index": 2,
+          "tag": "h4",
+          "selector": "div.l0nj51Mb > div > div.BQZwFn7g > h4.sr-only.m-0.select-none",
+          "attrs": {
+            "class": "sr-only m-0 select-none focus-visible:not-sr-only focus-visible:outline-2 focus-visible:outline-ring print:not-sr-only print:mt-4 print:mb-2 print:text-xs print:leading-normal print:font-bold print:group-data-[print-form",
+            "data-conversation-role": "user"
+          },
+          "rect": {
+            "x": 26,
+            "y": -2137,
+            "top": -2137,
+            "bottom": -2136,
+            "width": 1,
+            "height": 1
+          },
+          "textLength": 11,
+          "text": "Você disse:",
+          "childCount": 2,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "BQZwFn7g"
+            },
+            "selector": "div.BAkky6Mb > div.l0nj51Mb > div > div.BQZwFn7g"
+          }
+        },
+        {
+          "index": 3,
+          "tag": "h4",
+          "selector": "div > div.BQZwFn7g > div > h4.sr-only.m-0.select-none",
+          "attrs": {
+            "class": "sr-only m-0 select-none focus-visible:not-sr-only focus-visible:outline-2 focus-visible:outline-ring print:not-sr-only print:mt-4 print:mb-2 print:text-xs print:leading-normal print:font-bold print:group-data-[print-form",
+            "data-conversation-role": "assistant"
+          },
+          "rect": {
+            "x": 26,
+            "y": -1144,
+            "top": -1144,
+            "bottom": -1143,
+            "width": 1,
+            "height": 1
+          },
+          "textLength": 14,
+          "text": "ChatGPT disse:",
+          "childCount": 2,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "data-final-response": "",
+              "data-content-search-unit-key": "a0bb7e02-1563-4e4f-a307-2756e37e2583:2:assistant",
+              "data-chatgpt-assistant-response": "",
+              "data-chatgpt-search-unit-key": "a0bb7e02-1563-4e4f-a307-2756e37e2583:2:assistant",
+              "data-chatgpt-search-message-ids": "9c56fd1d-c553-46ea-a8fd-d8190cf54a8d 9c56fd1d-c553-46ea-a8fd-d8190cf54a8d"
+            },
+            "selector": "div.l0nj51Mb > div > div.BQZwFn7g > div"
+          }
+        }
+      ]
+    },
+    {
+      "selector": "[data-turn-key]",
+      "count": 2,
+      "samples": [
+        {
+          "index": 0,
+          "tag": "div",
+          "selector": "div.relative.shrink-0 > div.flex.flex-col > div.absolute.inset-x-0 > div",
+          "attrs": {
+            "data-turn-key": "ba11c5a2-e475-4abc-b965-6dc50944a10d"
+          },
+          "rect": {
+            "x": 26,
+            "y": -656460,
+            "top": -656460,
+            "bottom": -644019,
+            "width": 537,
+            "height": 12441
+          },
+          "textLength": 23432,
+          "text": "seg., 30 de nov. às 23:27 Você disse: CONTINUIDADE DO PROJETO EDITORIAL — E-BOOK 02: GUIA DO ARRAIS-AMADOR Estamos dando continuidade à produção do E-book 02 — Guia do Arrais-Amador, um material de apoio para candidatos à habilitação de Arrais-Amador, desenvolvido no contexto do projeto editorial de simulados náuticos da Azimuth. Você deverá assumir o papel ",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "data-virtualized-turn": "",
+              "class": "absolute inset-x-0"
+            },
+            "selector": "div.contents > div.relative.shrink-0 > div.flex.flex-col > div.absolute.inset-x-0"
+          }
+        },
+        {
+          "index": 1,
+          "tag": "div",
+          "selector": "div.relative.shrink-0 > div.flex.flex-col > div > div",
+          "attrs": {
+            "data-turn-key": "a0bb7e02-1563-4e4f-a307-2756e37e2583"
+          },
+          "rect": {
+            "x": 26,
+            "y": -2137,
+            "top": -2137,
+            "bottom": 2654,
+            "width": 537,
+            "height": 4791
+          },
+          "textLength": 22630,
+          "text": "Você disse: azimuth-guia-arrais-amador-m1m4-v0.5.0-guia-arrais-amador-m1m4-v0.5.0-manifest.json Código azimuth-guia-arrais-amador-m1m4-v0.5.0-guia-arrais-amador-m1m4-v0.5.0-conversation.json Código Azimuth Guia Arrais Amador M1m4 V0 id messageId imageIndex src rawSrc alt title category naturalWidth naturalHeight renderedWidth renderedHeight complete loading ",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "data-virtualized-turn": "",
+              "class": ""
+            },
+            "selector": "div.contents > div.relative.shrink-0 > div.flex.flex-col > div"
+          }
+        }
+      ]
+    },
+    {
+      "selector": "[data-virtualized-turn]",
+      "count": 2,
+      "samples": [
+        {
+          "index": 0,
+          "tag": "div",
+          "selector": "div.contents > div.relative.shrink-0 > div.flex.flex-col > div.absolute.inset-x-0",
+          "attrs": {
+            "data-virtualized-turn": "",
+            "class": "absolute inset-x-0"
+          },
+          "rect": {
+            "x": 26,
+            "y": -656460,
+            "top": -656460,
+            "bottom": -644019,
+            "width": 537,
+            "height": 12441
+          },
+          "textLength": 23432,
+          "text": "seg., 30 de nov. às 23:27 Você disse: CONTINUIDADE DO PROJETO EDITORIAL — E-BOOK 02: GUIA DO ARRAIS-AMADOR Estamos dando continuidade à produção do E-book 02 — Guia do Arrais-Amador, um material de apoio para candidatos à habilitação de Arrais-Amador, desenvolvido no contexto do projeto editorial de simulados náuticos da Azimuth. Você deverá assumir o papel ",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "flex flex-col"
+            },
+            "selector": "div.flex.min-h-full.flex-1 > div.contents > div.relative.shrink-0 > div.flex.flex-col"
+          }
+        },
+        {
+          "index": 1,
+          "tag": "div",
+          "selector": "div.contents > div.relative.shrink-0 > div.flex.flex-col > div",
+          "attrs": {
+            "data-virtualized-turn": "",
+            "class": ""
+          },
+          "rect": {
+            "x": 26,
+            "y": -2137,
+            "top": -2137,
+            "bottom": 2654,
+            "width": 537,
+            "height": 4791
+          },
+          "textLength": 22630,
+          "text": "Você disse: azimuth-guia-arrais-amador-m1m4-v0.5.0-guia-arrais-amador-m1m4-v0.5.0-manifest.json Código azimuth-guia-arrais-amador-m1m4-v0.5.0-guia-arrais-amador-m1m4-v0.5.0-conversation.json Código Azimuth Guia Arrais Amador M1m4 V0 id messageId imageIndex src rawSrc alt title category naturalWidth naturalHeight renderedWidth renderedHeight complete loading ",
+          "childCount": 1,
+          "parent": {
+            "tag": "div",
+            "attrs": {
+              "class": "flex flex-col"
+            },
+            "selector": "div.flex.min-h-full.flex-1 > div.contents > div.relative.shrink-0 > div.flex.flex-col"
+          }
+        }
+      ]
+    },
+    {
+      "selector": "[data-testid*='conversation']",
+      "count": 0,
+      "samples": []
+    },
+    {
+      "selector": "[data-testid*='message']",
+      "count": 0,
+      "samples": []
+    },
+    {
+      "selector": "main article",
+      "count": 0,
+      "samples": []
+    },
+    {
+      "selector": "main [role='listitem']",
+      "count": 0,
+      "samples": []
+    },
+    {
+      "selector": "[role='article']",
+      "count": 0,
+      "samples": []
+    }
+  ],
+  "scrollableCandidates": [
+    {
+      "selector": "div.h-full.flex.min-h-0 > div.contents > div.group/thread-scroll-layout.[--thread-composer-disclaimer-visibility:initial].has-[.composer-question-open]:[container-type:size] > div.fG6qEo6v.thread-scroll-container.peer/transcript",
+      "tag": "div",
+      "attrs": {
+        "data-mcp-app-scroll-host": "true",
+        "data-transcript-hidden": "false",
+        "data-app-action-timeline-scroll": "",
+        "class": "fG6qEo6v thread-scroll-container peer/transcript overflow-x-hidden contain-pane-overscroll overscroll-y-contain browser:overscroll-y-auto outline-none h-full active:[scroll-padding-bottom:calc(var(--thread-scroll-padding",
+        "role": "region",
+        "aria-label": "Conversa",
+        "data-thread-reading": "measured"
+      },
+      "overflowY": "auto",
+      "position": "static",
+      "scrollTop": 656544,
+      "scrollHeight": 664830,
+      "clientHeight": 765,
+      "maxScroll": 664065,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "top": 0,
+        "bottom": 765,
+        "width": 589,
+        "height": 765
+      },
+      "textLength": 46090,
+      "textStart": "seg., 30 de nov. às 23:27 Você disse: CONTINUIDADE DO PROJETO EDITORIAL — E-BOOK 02: GUIA DO ARRAIS-AMADOR Estamos dando continuidade à produção do E-book 02 — Guia do Arrais-Amado"
+    },
+    {
+      "selector": "div.flex.w-full.flex-col > section.w-full.overflow-hidden.rounded-2xl > div.h-72.border-t.border-default > div.h-full.overflow-auto",
+      "tag": "div",
+      "attrs": {
+        "class": "h-full overflow-auto"
+      },
+      "overflowY": "auto",
+      "position": "static",
+      "scrollTop": 0,
+      "scrollHeight": 10920,
+      "clientHeight": 277,
+      "maxScroll": 10643,
+      "rect": {
+        "x": 27,
+        "y": -1924,
+        "top": -1924,
+        "bottom": -1637,
+        "width": 535,
+        "height": 287
+      },
+      "textLength": 12211,
+      "textStart": "id messageId imageIndex src rawSrc alt title category naturalWidth naturalHeight renderedWidth renderedHeight complete loading firstSeenAt lastSeenAt observations 1 69f99590-903f-4"
+    },
+    {
+      "selector": "div.flex.w-full.flex-col > section.w-full.overflow-hidden.rounded-2xl > div.h-72.border-t.border-default > div.h-full.overflow-auto",
+      "tag": "div",
+      "attrs": {
+        "class": "h-full overflow-auto"
+      },
+      "overflowY": "auto",
+      "position": "static",
+      "scrollTop": 0,
+      "scrollHeight": 6360,
+      "clientHeight": 277,
+      "maxScroll": 6083,
+      "rect": {
+        "x": 27,
+        "y": -1578,
+        "top": -1578,
+        "bottom": -1291,
+        "width": 535,
+        "height": 287
+      },
+      "textLength": 5059,
+      "textStart": "id messageId linkIndex href text title firstSeenAt lastSeenAt observations 1 69f99590-903f-4148-add3-9f1c085d1230|0 69f99590-903f-4148-add3-9f1c085d1230 0 https://kroliczajama.pl/5"
+    }
+  ],
+  "notes": [
+    "Diagnóstico somente leitura; nenhuma rolagem foi executada.",
+    "Contagens representam somente elementos presentes no DOM neste instante.",
+    "A presença de um seletor não prova que ele represente uma mensagem completa.",
+    "A inspeção deve ser repetida em posições diferentes da conversa para avaliar virtualização."
+  ]
+}
